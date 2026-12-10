@@ -7,7 +7,7 @@
 
   <ItemGroup>
     <!-- Documento OpenAPI da API (Módulo 7), em /openapi/v1.json. -->
-    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>
@@ -16,11 +16,11 @@
          Tools: os comandos do Console do Gerenciador de Pacotes (Add-Migration, Update-Database).
          PrivateAssets="all" mantém as duas neste projeto, sem passar para quem o referencia, e,
          sem "compile" em IncludeAssets, o código da aplicação não enxerga essas classes. -->
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.15">
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.15">
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.16">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
